@@ -72,72 +72,26 @@ Here’s what I’ve used across work, school, and side projects. The stack depe
 ### Web & interface
 For building the parts people actually see and use.
 
-<p>
-  <img src="https://img.shields.io/badge/HTML5-573387?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-6c43aa?style=for-the-badge&amp;logo=css&amp;logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-453466?style=for-the-badge&amp;logo=javascript&amp;logoColor=white" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-5c358d?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-573387?style=for-the-badge&amp;logo=react&amp;logoColor=white" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-6c43aa?style=for-the-badge&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Tailwind%20CSS-453466?style=for-the-badge&amp;logo=tailwindcss&amp;logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Vite-5c358d?style=for-the-badge&amp;logo=vite&amp;logoColor=white" alt="Vite" />
-</p>
+<p><img src="./assets/badges-web.svg" alt="HTML5, CSS3, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Vite" /></p>
 
 ### Backend & data
 From the API to the database.
 
-<p>
-  <img src="https://img.shields.io/badge/C%23-3a285a?style=for-the-badge&amp;logo=dotnet&amp;logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/ASP.NET%20Core-504278?style=for-the-badge&amp;logo=dotnet&amp;logoColor=white" alt="ASP.NET Core" />
-  <img src="https://img.shields.io/badge/Blazor-493470?style=for-the-badge&amp;logo=blazor&amp;logoColor=white" alt="Blazor" />
-  <img src="https://img.shields.io/badge/SQL%20Server-604399?style=for-the-badge" alt="SQL Server" />
-  <img src="https://img.shields.io/badge/PostgreSQL-3a285a?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MySQL-504278?style=for-the-badge&amp;logo=mysql&amp;logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Node.js-493470?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express-604399?style=for-the-badge&amp;logo=express&amp;logoColor=white" alt="Express" />
-  <img src="https://img.shields.io/badge/Prisma-3a285a?style=for-the-badge&amp;logo=prisma&amp;logoColor=white" alt="Prisma" />
-  <img src="https://img.shields.io/badge/Socket.IO-504278?style=for-the-badge&amp;logo=socketdotio&amp;logoColor=white" alt="Socket.IO" />
-  <img src="https://img.shields.io/badge/PHP-493470?style=for-the-badge&amp;logo=php&amp;logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/Python-604399?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" />
-</p>
+<p><img src="./assets/badges-backend.svg" alt="C#, ASP.NET Core, Blazor, SQL Server, PostgreSQL, MySQL, Node.js, Express, Prisma, Socket.IO, PHP, Python" /></p>
 
 ### Tools & deployment
 What I reach for to design, test, and ship.
 
-<p>
-  <img src="https://img.shields.io/badge/Git-432957?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-59356e?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Docker-433865?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Linux-634285?style=for-the-badge&amp;logo=linux&amp;logoColor=white" alt="Linux" />
-  <img src="https://img.shields.io/badge/Postman-432957?style=for-the-badge&amp;logo=postman&amp;logoColor=white" alt="Postman" />
-  <img src="https://img.shields.io/badge/Figma-59356e?style=for-the-badge&amp;logo=figma&amp;logoColor=white" alt="Figma" />
-  <img src="https://img.shields.io/badge/Vercel-433865?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Vercel" />
-  <img src="https://img.shields.io/badge/Netlify-634285?style=for-the-badge&amp;logo=netlify&amp;logoColor=white" alt="Netlify" />
-  <img src="https://img.shields.io/badge/Render-432957?style=for-the-badge&amp;logo=render&amp;logoColor=white" alt="Render" />
-  <img src="https://img.shields.io/badge/IIS-59356e?style=for-the-badge" alt="IIS" />
-</p>
+<p><img src="./assets/badges-shipping.svg" alt="Git, GitHub Actions, Docker, Linux, Postman, Figma, Vercel, Netlify, Render, IIS" /></p>
 
 <details>
 <summary><strong>More I’ve worked with or explored</strong></summary>
 
-<p>
-  <img src="https://img.shields.io/badge/Astro-3a294f?style=for-the-badge&amp;logo=astro&amp;logoColor=white" alt="Astro" />
-  <img src="https://img.shields.io/badge/Svelte-3a294f?style=for-the-badge&amp;logo=svelte&amp;logoColor=white" alt="Svelte" />
-  <img src="https://img.shields.io/badge/NestJS-3a294f?style=for-the-badge&amp;logo=nestjs&amp;logoColor=white" alt="NestJS" />
-  <img src="https://img.shields.io/badge/SQLite-3a294f?style=for-the-badge&amp;logo=sqlite&amp;logoColor=white" alt="SQLite" />
-  <img src="https://img.shields.io/badge/MongoDB-3a294f?style=for-the-badge&amp;logo=mongodb&amp;logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Firebase-3a294f?style=for-the-badge&amp;logo=firebase&amp;logoColor=white" alt="Firebase" />
-  <img src="https://img.shields.io/badge/Supabase-3a294f?style=for-the-badge&amp;logo=supabase&amp;logoColor=white" alt="Supabase" />
-</p>
+<p><img src="./assets/badges-explored.svg" alt="Astro, Svelte, NestJS, SQLite, MongoDB, Firebase, Supabase" /></p>
 
 </details>
 
-<p>
-  <img src="https://img.shields.io/badge/UI%2FUX-684599?style=for-the-badge&amp;logo=figma&amp;logoColor=white" alt="UI/UX" />
-  <img src="https://img.shields.io/badge/Responsive%20design-443169?style=for-the-badge" alt="Responsive design" />
-  <img src="https://img.shields.io/badge/Pixel%20art-624176?style=for-the-badge" alt="Pixel art" />
-  <img src="https://img.shields.io/badge/Dark%20UI-39274c?style=for-the-badge" alt="Dark UI" />
-</p>
+<p><img src="./assets/badges-design.svg" alt="UI/UX, Responsive design, Pixel art, Dark UI" /></p>
 
 ## GitHub Activity
 
