@@ -21,7 +21,7 @@
 
 I studied web development at CTP CEDES Don Bosco in Costa Rica. I’m interested in both sides of a web app: the interface people use and the code and data that make it work. Lately, I’ve been learning more about system design, deployment, and security.
 
-Outside of coding, I’m into video games, animation, pixel art, and a good movie or series.
+Outside of coding, I’m a friendly person who loves playing video games, learning new things, or just watching a good movie or series :P
 
 <img src="./assets/pixel-divider.svg" width="100%" alt="" />
 
