@@ -79,22 +79,21 @@
   <g opacity="0.95" filter="url(#shadow)">
     <rect x="74" y="58" width="236" height="30" rx="15" fill="#0F1220" stroke="#8B5CF6"/>
     <circle cx="97" cy="73" r="5" fill="#8B5CF6"/>
-    <text x="112" y="78" fill="#E9D5FF" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="2.3">IT ASSISTANT · DEV</text>
+    <text x="112" y="78" fill="#E9D5FF" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="2.3">FULL STACK LEARNER</text>
   </g>
 
   <text x="76" y="164" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="58" font-weight="700">Yerick Mondragón</text>
   <text x="76" y="212" fill="#D8B4FE" font-family="Segoe UI, Arial, sans-serif" font-size="24">Software development · UI/UX · Costa Rica</text>
-  <text x="76" y="266" fill="#E5E7EB" font-family="Consolas, 'Courier New', monospace" font-size="22">Building web apps for real workflows,</text>
-  <text x="76" y="296" fill="#E5E7EB" font-family="Consolas, 'Courier New', monospace" font-size="22">with a soft spot for dark UI and pixel art.</text>
+  <text x="76" y="266" fill="#E5E7EB" font-family="Consolas, 'Courier New', monospace" font-size="22">Building web apps for real workflows.</text>
 
-  <g transform="translate(78 316)">
+  <g transform="translate(78 306)">
     <rect width="170" height="46" rx="15" fill="url(#chip1)" stroke="#7C3AED"/>
     <rect x="16" y="14" width="16" height="16" rx="4" fill="#8B5CF6"/>
     <path d="M22 20H26V24H22V20Z" fill="#F8FAFC"/>
     <text x="44" y="29" fill="#F5F3FF" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600">Full Stack</text>
   </g>
 
-  <g transform="translate(268 316)">
+  <g transform="translate(268 306)">
     <rect width="170" height="46" rx="15" fill="url(#chip2)" stroke="#9333EA"/>
     <ellipse cx="24" cy="17" rx="8" ry="4" fill="#DDD6FE"/>
     <rect x="16" y="17" width="16" height="10" fill="#A78BFA"/>
@@ -103,7 +102,7 @@
     <text x="44" y="29" fill="#F5F3FF" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600">Databases</text>
   </g>
 
-  <g transform="translate(458 316)">
+  <g transform="translate(458 306)">
     <rect width="170" height="46" rx="15" fill="url(#chip3)" stroke="#A855F7"/>
     <rect x="16" y="14" width="16" height="16" rx="4" fill="#A855F7"/>
     <path d="M20 18H28" stroke="#F8FAFC" stroke-width="1.8" stroke-linecap="round"/>
@@ -112,41 +111,36 @@
     <text x="44" y="29" fill="#F5F3FF" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600">UI/UX</text>
   </g>
 
-  <g transform="translate(880 64)">
-    <rect x="0" y="0" width="324" height="260" rx="26" fill="#0A0E19" stroke="url(#panelStroke)" stroke-width="2"/>
-    <rect x="16" y="16" width="292" height="228" rx="18" fill="#0E1322" stroke="#FFFFFF" stroke-opacity="0.06"/>
-    <rect x="28" y="28" width="268" height="204" rx="16" fill="#0C111D"/>
-    <rect x="28" y="28" width="268" height="204" rx="16" fill="url(#pixelGrid)" opacity="0.45"/>
-
-    <rect x="46" y="48" width="94" height="12" rx="6" fill="#31204D"/>
-    <rect x="150" y="48" width="42" height="12" rx="6" fill="#4C1D95"/>
-    <rect x="200" y="48" width="78" height="12" rx="6" fill="#7C3AED"/>
-
-    <g opacity="0.96">
-      <rect x="52" y="90" width="70" height="70" rx="14" fill="#161B2C" stroke="#8B5CF6"/>
-      <path d="M72 111L84 123L72 135" stroke="#E9D5FF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M95 135H110" stroke="#F0ABFC" stroke-width="7" stroke-linecap="round"/>
-
-      <rect x="138" y="92" width="116" height="16" rx="8" fill="#2B2144"/>
-      <rect x="138" y="118" width="88" height="11" rx="5.5" fill="#C084FC"/>
-      <rect x="138" y="139" width="124" height="11" rx="5.5" fill="#7C3AED"/>
-
-      <rect x="52" y="180" width="210" height="18" rx="9" fill="#151B2A" stroke="#2A2141"/>
-      <rect x="59" y="185" width="134" height="8" rx="4" fill="url(#accent)"/>
-      <circle cx="246" cy="189" r="4" fill="#F0ABFC"/>
-    </g>
-
-    <g opacity="0.75">
-      <rect x="252" y="92" width="16" height="16" fill="#A855F7"/>
-      <rect x="268" y="92" width="16" height="16" fill="#7C3AED"/>
-      <rect x="252" y="108" width="16" height="16" fill="#7C3AED"/>
-      <rect x="268" y="108" width="16" height="16" fill="#EC4899"/>
-
-      <rect x="230" y="154" width="12" height="12" fill="#A78BFA"/>
-      <rect x="242" y="154" width="12" height="12" fill="#F0ABFC"/>
-      <rect x="230" y="166" width="12" height="12" fill="#7C3AED"/>
-      <rect x="242" y="166" width="12" height="12" fill="#A855F7"/>
-    </g>
+  <g transform="translate(855 54)">
+    <rect width="350" height="282" rx="24" fill="#0A0E19" stroke="url(#panelStroke)" stroke-width="2"/>
+    <rect x="12" y="12" width="326" height="258" rx="16" fill="#121325" stroke="#A68CD4" stroke-opacity=".26"/>
+    <path d="M13 45H337" stroke="#AF91EB" stroke-opacity=".30"/>
+    <circle cx="27" cy="29" r="3" fill="#F0A6F5"/><circle cx="39" cy="29" r="3" fill="#B49AFB"/><circle cx="51" cy="29" r="3" fill="#7961BD"/>
+    <text x="326" y="32" text-anchor="end" fill="#C1A6F2" opacity=".85" font-family="monospace" font-size="10" letter-spacing="2">PIXEL STUDIO / 01</text>
+    <svg x="23" y="55" width="304" height="170" viewBox="0 0 304 170">
+      <defs>
+        <linearGradient id="studioSky" x1="0" y1="0" x2="0" y2="170" gradientUnits="userSpaceOnUse"><stop stop-color="#100F27"/><stop offset="1" stop-color="#50316E"/></linearGradient>
+        <radialGradient id="studioGlow"><stop stop-color="#E39EFF" stop-opacity=".43"/><stop offset="1" stop-color="#BB77FF" stop-opacity="0"/></radialGradient>
+        <pattern id="scanline" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 3h4" stroke="#130D24" stroke-opacity=".17"/></pattern>
+      </defs>
+      <rect width="304" height="170" fill="url(#studioSky)"/>
+      <ellipse cx="227" cy="61" rx="76" ry="69" fill="url(#studioGlow)"/>
+      <g shape-rendering="crispEdges">
+        <path d="M211 31h28v4h8v8h5v28h-5v8h-8v4h-28v-4h-8v-8h-5V43h5v-8h8z" fill="#D0A8FC"/>
+        <path d="M208 64h8v8h-8zm23-25h8v8h-8zm6 16h10v5h-10zm-17-8h7v4h-7z" fill="#9A72D2"/>
+        <path d="M21 29h3v3h-3zm29 19h3v3h-3zm29-33h3v3h-3zm32 51h3v3h-3zm87-47h3v3h-3zm70 60h3v3h-3zm14-42h3v3h-3zm-139-3h3v3h-3z" fill="#EAD3FF"/>
+        <path d="M126 44h3v5h5v3h-5v5h-3v-5h-5v-3h5zM273 15h3v4h4v3h-4v4h-3v-4h-4v-3h4z" fill="#F2C5FF"/>
+        <path d="M0 128h24v-8h17v-13h16V95h16V83h16V72h16v12h16v14h16v12h16v10h16v-10h20v-8h20v-8h20v6h20v8h20v10h18v-8h17v60H0z" fill="#3C285B"/>
+        <path d="M0 146h26v-6h24v-7h18v-13h17v-8h18v8h17v12h17v9h28v-7h15v-6h17v-9h16v-8h16v10h16v8h16v9h23v6h20v26H0z" fill="#2A1E43"/>
+        <path d="M0 154h31v-4h27v-4h29v-8h28v4h28v9h31v-5h31v-6h28v7h25v5h46v18H0z" fill="#18142C"/>
+        <path d="M110 142l14-5h10l12 5-7 4h-26zm47 8 17-4h10l10 4-9 3h-22zm40 9h34l-5 3h-33z" fill="#6F4B92" opacity=".70"/>
+        <path d="M66 145v-6h4v6zM82 140v-7h6v7zM251 147v-7h5v7z" fill="#D386D4" opacity=".8"/>
+      </g>
+      <rect width="304" height="170" fill="url(#scanline)"/>
+    </svg>
+    <path d="M25 236H325" stroke="#AF91EB" stroke-opacity=".29"/>
+    <rect x="26" y="246" width="6" height="6" fill="#D697F5"/><rect x="36" y="246" width="6" height="6" fill="#A884F2"/><rect x="46" y="246" width="6" height="6" fill="#7659B6"/>
+    <text x="325" y="252" text-anchor="end" fill="#C3A9EB" font-family="monospace" font-size="10" letter-spacing="1.7">NIGHT BUILD</text>
   </g>
 
   <g opacity="0.8">
