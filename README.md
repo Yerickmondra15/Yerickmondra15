@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-hero-v2.svg" width="100%" alt="Yerick Mondragón · IT Assistant and developer from Costa Rica" />
+  <img src="./assets/profile-hero-v2.svg" width="100%" alt="Yerick Mondragón · Full Stack Learner from Costa Rica. Violet pixel-art night scene." />
 </p>
 
 <h1 align="center">Yerick Mondragón</h1>
@@ -25,7 +25,7 @@
 
 <img src="./assets/project-showcase-um.svg" width="100%" alt="Project areas: operations, business applications and internal portals" />
 
-I contribute to these internal projects as an **IT Assistant at Unidos Mayoreo**.
+I contribute to these projects at **Unidos Mayoreo**.
 
 - **Operations tools** · Software for day-to-day workflows.
 - **Business applications** · Web interfaces that make routine work easier to manage.
