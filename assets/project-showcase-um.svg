@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="295" viewBox="0 0 1120 295" role="img" aria-labelledby="t d">
+<title id="t">Projects developed at Unidos Mayoreo</title><desc id="d">Illustrated index: Trazabilidad for warehouse operations, SICOC for payment tracking, CORE for internal systems.</desc>
+<defs><linearGradient id="b" x1="0" y1="0" x2="1120" y2="295" gradientUnits="userSpaceOnUse"><stop stop-color="#101321"/><stop offset="1" stop-color="#1c1430"/></linearGradient><pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 24V0h24" stroke="#bea6ff" stroke-opacity=".08" fill="none"/></pattern><clipPath id="cl"><rect x="1" y="1" width="1118" height="293" rx="23"/></clipPath></defs>
+<g clip-path="url(#cl)"><rect width="1120" height="295" fill="url(#b)"/><rect width="1120" height="295" fill="url(#g)"/><path d="M790 60h127l32-30h93m-129 29 31 29h98m-67-58 31-31" fill="none" stroke="#b592fb" stroke-opacity=".24"/><path d="M1038 27h7v7h-7zm0 58h7v7h-7z" fill="#d9b2ff" fill-opacity=".7"/>
+<text x="37" y="49" fill="#c6aaff" font-family="monospace" font-size="16" letter-spacing="3">01 / WORK IN PRACTICE</text><text x="36" y="89" fill="#f5edff" font-family="system-ui, sans-serif" font-size="34" font-weight="700">Built at Unidos Mayoreo</text>
+<g transform="translate(36 114)">
+<rect width="338" height="147" rx="15" fill="#0d0c18" fill-opacity=".78" stroke="#bd9cff" stroke-opacity=".32"/><path d="M17 112v18h18m285-91V19h-17" fill="none" stroke="#bd9cff" stroke-opacity=".54" stroke-width="2"/>
+<rect x="20" y="21" width="59" height="54" rx="10" fill="#bd9cff" fill-opacity=".12"/><g style="color:#bd9cff" transform="translate(32 34) scale(.68)"><path d="M0 14V2h12m30 0h12v12M0 28v12h12m42-12v12H42M12 11v20m7-20v20m8-20v20m7-20v20m8-20v20" fill="none" stroke="currentColor" stroke-width="3"/></g>
+<text x="313" y="45" text-anchor="end" fill="#bd9cff" font-family="monospace" font-size="17" opacity=".85">/01</text>
+<text x="22" y="104" fill="#f4effc" font-family="system-ui, sans-serif" font-weight="700" font-size="29">Trazabilidad</text>
+<text x="22" y="129" fill="#c8badb" font-family="system-ui, sans-serif" font-size="19">Warehouse operations</text></g>
+<g transform="translate(390 114)">
+<rect width="338" height="147" rx="15" fill="#0d0c18" fill-opacity=".78" stroke="#eb96dc" stroke-opacity=".32"/><path d="M17 112v18h18m285-91V19h-17" fill="none" stroke="#eb96dc" stroke-opacity=".54" stroke-width="2"/>
+<rect x="20" y="21" width="59" height="54" rx="10" fill="#eb96dc" fill-opacity=".12"/><g style="color:#eb96dc" transform="translate(32 34) scale(.68)"><path d="M2 0v40h51M12 31V21h7v10m8 0V14h7v17m8 0V6h7v25" fill="none" stroke="currentColor" stroke-width="3"/></g>
+<text x="313" y="45" text-anchor="end" fill="#eb96dc" font-family="monospace" font-size="17" opacity=".85">/02</text>
+<text x="22" y="104" fill="#f4effc" font-family="system-ui, sans-serif" font-weight="700" font-size="29">SICOC</text>
+<text x="22" y="129" fill="#c8badb" font-family="system-ui, sans-serif" font-size="19">Payment tracking</text></g>
+<g transform="translate(744 114)">
+<rect width="338" height="147" rx="15" fill="#0d0c18" fill-opacity=".78" stroke="#9fbcff" stroke-opacity=".32"/><path d="M17 112v18h18m285-91V19h-17" fill="none" stroke="#9fbcff" stroke-opacity=".54" stroke-width="2"/>
+<rect x="20" y="21" width="59" height="54" rx="10" fill="#9fbcff" fill-opacity=".12"/><g style="color:#9fbcff" transform="translate(32 34) scale(.68)"><path d="M1 1h17v17H1zm26 0h17v17H27zM1 27h17v17H1zm26 0h17v17H27z" fill="none" stroke="currentColor" stroke-width="3"/><path d="M18 9h9m-18 9v9m26-9v9m-17 8h9" stroke="currentColor" stroke-width="3"/></g>
+<text x="313" y="45" text-anchor="end" fill="#9fbcff" font-family="monospace" font-size="17" opacity=".85">/03</text>
+<text x="22" y="104" fill="#f4effc" font-family="system-ui, sans-serif" font-weight="700" font-size="29">CORE</text>
+<text x="22" y="129" fill="#c8badb" font-family="system-ui, sans-serif" font-size="19">Internal systems portal</text></g>
+</g><rect x="1" y="1" width="1118" height="293" rx="23" fill="none" stroke="#8665b8" stroke-opacity=".6" stroke-width="2"/>
+</svg>
