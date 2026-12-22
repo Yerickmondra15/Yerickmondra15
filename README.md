@@ -21,7 +21,7 @@
 
 ## 01. Projects at Unidos Mayoreo
 
-<img src="./assets/project-showcase-um.svg" width="100%" alt="Project areas: operations, business applications and internal portals" />
+<img src="./assets/work-projects-triptych.svg" width="100%" alt="Project areas: operations, business applications and internal portals" />
 
 At **Unidos Mayoreo**, I work on tools people use to get through their day. Here are three areas I’ve contributed to:
 
