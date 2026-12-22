@@ -2,8 +2,6 @@
   <img src="./assets/profile-hero-v2.svg" width="100%" alt="Yerick Mondragón · Full Stack Learner from Costa Rica. Violet pixel-art night scene." />
 </p>
 
-<h1 align="center">Yerick Mondragón</h1>
-
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=20&amp;duration=2900&amp;pause=1800&amp;color=C6A5FF&amp;center=true&amp;vCenter=true&amp;width=730&amp;height=48&amp;lines=Internal+tools+for+real+workflows;Web+experiences+with+visual+identity" width="100%" alt="Internal tools for real workflows · Web experiences with visual identity" />
 </p>
