@@ -17,6 +17,12 @@
   <a href="#01-projects-at-unidos-mayoreo">Work</a> · <a href="#02-genio-web-builder">GENIO</a> · <a href="#03-my-toolbox">Stack</a> · <a href="#github-activity">GitHub Activity</a>
 </p>
 
+## About me
+
+I studied web development at CTP CEDES Don Bosco in Costa Rica. I’m interested in both sides of a web app: the interface people use and the code and data that make it work. Lately, I’ve been learning more about system design, deployment, and security.
+
+Outside of coding, I’m into video games, animation, pixel art, and a good movie or series. That’s probably where my taste for dark interfaces comes from.
+
 <img src="./assets/pixel-divider.svg" width="100%" alt="" />
 
 ## 01. Projects at Unidos Mayoreo
