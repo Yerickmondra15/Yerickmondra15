@@ -79,7 +79,7 @@
   <g opacity="0.95" filter="url(#shadow)">
     <rect x="74" y="58" width="236" height="30" rx="15" fill="#0F1220" stroke="#8B5CF6"/>
     <circle cx="97" cy="73" r="5" fill="#8B5CF6"/>
-    <text x="112" y="78" fill="#E9D5FF" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="2.3">IT ASSISTANT · DEVELOPER</text>
+    <text x="112" y="78" fill="#E9D5FF" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="2.3">IT ASSISTANT · DEV</text>
   </g>
 
   <text x="76" y="164" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="58" font-weight="700">Yerick Mondragón</text>
