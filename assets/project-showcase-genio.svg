@@ -3,7 +3,7 @@
 <defs><linearGradient id="a" x1="0" y1="0" x2="1120" y2="229" gradientUnits="userSpaceOnUse"><stop stop-color="#111524"/><stop offset="1" stop-color="#261837"/></linearGradient><pattern id="p" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#bd9dfc" fill-opacity=".2"/></pattern><clipPath id="clip"><rect x="1" y="1" width="1118" height="227" rx="20"/></clipPath></defs>
 <g clip-path="url(#clip)">
 <rect width="1120" height="229" fill="url(#a)"/><rect x="470" width="650" height="229" fill="url(#p)"/>
-<text x="37" y="57" font-family="monospace" font-size="17" letter-spacing="3" fill="#c5a7ff">02 / TEAM PROJECT</text>
+<text x="37" y="57" font-family="monospace" font-size="17" letter-spacing="3" fill="#c5a7ff">TEAM PROJECT</text>
 <text x="36" y="126" font-family="system-ui, sans-serif" font-size="66" font-weight="800" fill="#faf5ff">GENIO</text>
 <text x="39" y="170" font-family="system-ui, sans-serif" font-size="25" fill="#dcd0ee">Visual website builder</text>
 <g transform="translate(620 24)">
