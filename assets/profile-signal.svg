@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="148" viewBox="0 0 960 148" role="img" aria-labelledby="title desc">
+  <title id="title">Violet pixel-art signal</title>
+  <desc id="desc">A purple pixel monogram floats above stepped terrain, framed by a dark grid and radar rings.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#15121e"/><stop offset="1" stop-color="#0e1017"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".76" cy=".48" r=".46">
+      <stop stop-color="#a671ff" stop-opacity=".27"/><stop offset="1" stop-color="#a671ff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#ba9bea" stroke-opacity=".10"/>
+    </pattern>
+    <clipPath id="frame"><rect width="960" height="148" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="148" fill="url(#bg)"/>
+    <rect x="300" width="660" height="148" fill="url(#grid)"/>
+    <rect width="960" height="148" fill="url(#glow)"/>
+    <g stroke="#b998fb" fill="none" opacity=".25">
+      <circle cx="740" cy="73" r="54"/><circle cx="740" cy="73" r="79"/><circle cx="740" cy="73" r="110"/>
+      <path d="M594 73h292M740 0v148"/>
+    </g>
+    <path d="M0 138h121v-13h56v-14h69v14h47v-18h51V92h42v15h46v15h41v-12h55v-12h53V83h43v28h63v15h52v-12h58v-12h47V86h55v15h61v47H0z" fill="#231930" opacity=".88"/>
+    <path d="M0 138h121v-13h56v-14h69v14h47v-18h51V92h42v15h46v15h41v-12h55v-12h53V83h43v28h63v15h52v-12h58v-12h47V86h55v15h61" fill="none" stroke="#a284d8" stroke-opacity=".39"/>
+    <g fill="#c8aaff" shape-rendering="crispEdges">
+      <path d="M712 40h12v12h10v12h12V52h10V40h12v18h-10v12h-12v33h-12V70h-12V58h-10z"/>
+      <path d="M681 28h5v5h-5zM796 35h6v6h-6zM821 91h4v4h-4zM651 61h4v4h-4zM875 50h5v5h-5z" opacity=".68"/>
+    </g>
+    <g fill="#c8aaff" opacity=".82" font-family="ui-monospace, monospace" font-size="16" letter-spacing="4">
+      <text x="42" y="58">YERICK / DEV</text>
+    </g>
+    <path d="M42 77h29m7 0h8m7 0h4" stroke="#ac86f2" stroke-width="3"/>
+  </g>
+  <rect x=".5" y=".5" width="959" height="147" rx="15.5" fill="none" stroke="#9473cb" stroke-opacity=".43"/>
+</svg>
