@@ -81,11 +81,12 @@ A team project for a drag-and-drop website builder aimed at small businesses in 
 ## GitHub Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Yerickmondra15&amp;theme=dark&amp;hide_border=true&amp;background=12101E&amp;ring=A78BFA&amp;fire=E9A5FF&amp;currStreakLabel=C084FC&amp;sideNums=E5DDF5&amp;currStreakNum=E5DDF5&amp;sideLabels=E5DDF5&amp;dates=ACA0BC" alt="GitHub contribution streak" width="62%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Yerickmondra15&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=C084FC&amp;icon_color=A78BFA&amp;text_color=C9D1D9" width="51%" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yerickmondra15&amp;layout=compact&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=C084FC&amp;icon_color=A78BFA&amp;text_color=C9D1D9" width="37%" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Yerickmondra15&amp;bg_color=12101E&amp;color=E5DDF5&amp;line=A78BFA&amp;point=F0A8F4&amp;area_color=6D28D9&amp;hide_border=true&amp;area=true" alt="GitHub contribution activity graph" width="100%" />
+  <img src="https://streak-stats.demolab.com?user=Yerickmondra15&amp;theme=dark&amp;hide_border=true&amp;background=12101E&amp;ring=A78BFA&amp;fire=E9A5FF&amp;currStreakLabel=C084FC&amp;sideNums=E5DDF5&amp;currStreakNum=E5DDF5&amp;sideLabels=E5DDF5&amp;dates=ACA0BC" alt="GitHub contribution streak" width="62%" />
 </p>
 
 <p align="center"><a href="https://github.com/Yerickmondra15#js-contribution-activity">View my GitHub contributions</a></p>
