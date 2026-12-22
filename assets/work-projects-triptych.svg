@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="286" viewBox="0 0 1120 286" role="img" aria-labelledby="title description">
+<title id="title">A visual index of projects developed at Unidos Mayoreo</title>
+<desc id="description">Three original illustrations: stacked boxes for operations, a notebook for business apps, and a tiled browser window for internal portals. These are illustrations, not screenshots.</desc>
+<defs>
+ <linearGradient id="frame" x1="0" y1="0" x2="1120" y2="286" gradientUnits="userSpaceOnUse"><stop stop-color="#151329"/><stop offset="1" stop-color="#22172f"/></linearGradient>
+ <linearGradient id="box" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#664996"/><stop offset="1" stop-color="#2b2145"/></linearGradient>
+ <linearGradient id="note" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#523960"/><stop offset="1" stop-color="#241a39"/></linearGradient>
+ <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#3f456e"/><stop offset="1" stop-color="#1c203a"/></linearGradient>
+ <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><rect x="2" y="2" width="1.5" height="1.5" rx=".5" fill="#d3b0ff" opacity=".22"/></pattern>
+ <clipPath id="edge"><rect x="1" y="1" width="1118" height="284" rx="23"/></clipPath>
+ <radialGradient id="g1"><stop stop-color="#9662e1" stop-opacity=".3"/><stop offset="1" stop-color="#9662e1" stop-opacity="0"/></radialGradient>
+ <radialGradient id="g2"><stop stop-color="#c568ba" stop-opacity=".25"/><stop offset="1" stop-color="#c568ba" stop-opacity="0"/></radialGradient>
+ <radialGradient id="g3"><stop stop-color="#718bef" stop-opacity=".27"/><stop offset="1" stop-color="#718bef" stop-opacity="0"/></radialGradient>
+</defs>
+<g clip-path="url(#edge)">
+ <rect width="1120" height="286" fill="url(#frame)"/>
+ <rect x="20" y="20" width="1080" height="183" rx="15" fill="#0e1020" fill-opacity=".64" stroke="#c0a2f0" stroke-opacity=".11"/>
+ <rect x="20" y="20" width="1080" height="183" rx="15" fill="url(#dots)"/>
+ <ellipse cx="201" cy="112" rx="173" ry="104" fill="url(#g1)"/><ellipse cx="560" cy="112" rx="173" ry="104" fill="url(#g2)"/><ellipse cx="919" cy="112" rx="173" ry="104" fill="url(#g3)"/>
+ <path d="M378 36v150M742 36v150" stroke="#c6a7f1" stroke-opacity=".17" stroke-dasharray="3 7"/>
+ <g fill="none" stroke-width="1.5" opacity=".52">
+  <path d="M55 73h28V51h20m184 104h19v-32h28m-260 43h24v-14" stroke="#be9af5"/>
+  <path d="M413 64h29v-17h25m200 101h49m-287 17h29v-16" stroke="#db94cf"/>
+  <path d="M776 61h25V48h25m185 92h25v-24h27m-251 51h43" stroke="#9faeeb"/>
+ </g>
+ <g fill="#ceb0fc" fill-opacity=".77"><path d="M50 70h6v6h-6zm281 50h6v6h-6zM409 61h6v6h-6zm304 84h6v6h-6zM773 58h6v6h-6zm288 55h6v6h-6z"/></g>
+
+ <!-- Operations: an illustrated pair of boxes, not an interface screenshot. -->
+ <g transform="translate(199 122)" stroke="#b99ae8" stroke-width="2" stroke-linejoin="round">
+  <path d="M-93 25l92-43 95 43-95 43z" fill="#10101c" fill-opacity=".72" stroke-opacity=".3"/>
+  <path d="M-75-2l49-22 49 22-49 22z" fill="#845db0"/><path d="M-75-2v45l49 22V20z" fill="#34264e"/><path d="M-26 20l49-22v45l-49 22z" fill="url(#box)"/>
+  <path d="M-53-12l49 22m-49-22v16m60 24v12m5-14v12m5-14v12" stroke="#dfbdff" stroke-opacity=".72"/>
+  <path d="M-5-52l43-19 46 19-46 21z" fill="#8961bc"/><path d="M-5-52v35L38 4v-35z" fill="#3d2d5c"/><path d="M38-31l46-21v36L38 4z" fill="url(#box)"/>
+  <path d="M17-61l45 21m-45-21v15m50 6v9m5-11v9" stroke="#e7c8ff" stroke-opacity=".78"/>
+ </g>
+
+ <!-- Business apps: notebook and abstract chart. -->
+ <g transform="translate(560 112)" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M-86 46l62 18 112-13-54-14z" fill="#130f20" opacity=".66"/>
+  <g transform="rotate(-9)">
+   <rect x="-58" y="-60" width="111" height="121" rx="11" fill="url(#note)" stroke="#d18bc5" stroke-width="2"/>
+   <path d="M-36-60V61" stroke="#c886c7" stroke-opacity=".55" stroke-width="2"/>
+   <path d="M-24-35h18m-18 10h45m-45 10h33m-33 10h26" stroke="#e8b3df" stroke-width="3" opacity=".74"/>
+   <path d="M-63-36h15m-15 20h15m-15 20h15m-15 20h15" stroke="#e4a7de" stroke-width="3"/>
+  </g>
+  <rect x="-10" y="4" width="85" height="45" rx="7" fill="#2b1c3b" stroke="#e0a2d4" stroke-width="1.7"/>
+  <path d="M4 36h58M13 36V26m13 10V20m13 16V28m13 8V14" stroke="#f1abe5" stroke-width="3"/>
+ </g>
+
+ <!-- Internal portals: simple browser tiles. -->
+ <g transform="translate(926 114)">
+  <path d="M-82 47l76 18 96-19-67-17z" fill="#111124" opacity=".77"/>
+  <rect x="-46" y="-63" width="126" height="94" rx="12" fill="#2a2c51" stroke="#a1adeb" stroke-opacity=".55" stroke-width="2"/>
+  <rect x="-77" y="-41" width="140" height="96" rx="12" fill="url(#screen)" stroke="#b8b8fb" stroke-width="2"/>
+  <path d="M-76-18H62" stroke="#9d9bd6" stroke-opacity=".65" stroke-width="1.5"/>
+  <circle cx="-63" cy="-29" r="2.8" fill="#e5aef3"/><circle cx="-53" cy="-29" r="2.8" fill="#bcb1f7"/><circle cx="-43" cy="-29" r="2.8" fill="#8f9be3"/>
+  <g fill="#171c36" stroke="#aab0ec" stroke-opacity=".7" stroke-width="1.3"><rect x="-62" y="-6" width="45" height="47" rx="5"/><rect x="-7" y="-6" width="55" height="18" rx="5"/><rect x="-7" y="21" width="55" height="20" rx="5"/></g>
+  <path d="M-49 11h18m-18 9h12M4 3h23m-23 28h30" stroke="#c4c6ff" stroke-opacity=".78" stroke-width="2.6" stroke-linecap="round"/>
+ </g>
+
+ <path d="M20 216h1080" stroke="#c19eea" stroke-opacity=".24"/>
+ <g text-anchor="middle" font-family="system-ui, sans-serif" font-size="30" font-weight="700"><text x="199" y="257" fill="#eee0ff">Operations</text><text x="560" y="257" fill="#f6dff2">Business apps</text><text x="926" y="257" fill="#e3e5ff">Internal portals</text></g>
+ <g stroke-width="2.5" stroke-linecap="round"><path d="M184 270h30" stroke="#b695ec"/><path d="M545 270h30" stroke="#d796cd"/><path d="M911 270h30" stroke="#aab1ec"/></g>
+</g>
+<rect x="1" y="1" width="1118" height="284" rx="23" fill="none" stroke="#9275c6" stroke-opacity=".57" stroke-width="2"/>
+</svg>
